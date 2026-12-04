@@ -1,20 +1,5 @@
 [
   {
-    "title": "耳で聞く！ システム設計 視点の 行動経済学 5",
-    "url": "https://qiita.com/maskot1977/items/76cb2a92efe0433b1de4",
-    "posted_at": "2026-11-13"
-  },
-  {
-    "title": "Jensen Huang resigns",
-    "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
-    "posted_at": "2026-11-13"
-  },
-  {
-    "title": "緊急情報の音声放送システムにランサムウェア攻撃　滋賀県甲賀市、屋外拡声器など使えず",
-    "url": "https://www.itmedia.co.jp/news/article/2611/13/2000003167/",
-    "posted_at": "2026-11-13"
-  },
-  {
     "title": "オプショナルチェイニングでもTypeErrorになる3つの境界：階層・括弧・関数をNode.jsで実測",
     "url": "https://qiita.com/ennagara128/items/e5f6fc635bd4a31dd010",
     "posted_at": "2026-11-20"
@@ -43,5 +28,20 @@
     "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
     "url": "https://scottaaronson.blog/?p=10379",
     "posted_at": "2026-11-27"
+  },
+  {
+    "title": " ExastroのAIアシスタントでターゲットマシンの情報を収集する手順：シェルの作成・実行から結果確認まで",
+    "url": "https://qiita.com/Exastro-community/items/6a98a660ecbe4f227dd0",
+    "posted_at": "2026-12-04"
+  },
+  {
+    "title": "NSA advises immediate transition to post-quantum cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "posted_at": "2026-12-04"
+  },
+  {
+    "title": "楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
+    "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
+    "posted_at": "2026-12-04"
   }
 ]
