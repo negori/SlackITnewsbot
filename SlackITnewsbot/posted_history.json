@@ -1,20 +1,5 @@
 [
   {
-    "title": "オプショナルチェイニングでもTypeErrorになる3つの境界：階層・括弧・関数をNode.jsで実測",
-    "url": "https://qiita.com/ennagara128/items/e5f6fc635bd4a31dd010",
-    "posted_at": "2026-11-20"
-  },
-  {
-    "title": "2026年11月20日 今日のQiitaトレンド記事をポッドキャストで聴こう！",
-    "url": "https://qiita.com/ennagara128/items/2367588703fbee1cf6bb",
-    "posted_at": "2026-11-20"
-  },
-  {
-    "title": "Unauthenticated remote code execution in Nginx",
-    "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
-    "posted_at": "2026-11-20"
-  },
-  {
     "title": "【手書き版】Qiitaのトレンド記事に辟易したので拡張機能を作った",
     "url": "https://qiita.com/kawagoe6884/items/69a011cc6235634465a6",
     "posted_at": "2026-11-27"
@@ -43,5 +28,20 @@
     "title": "楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
     "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
     "posted_at": "2026-12-04"
+  },
+  {
+    "title": "【第11回】ブラウザ完結にこだわっていた現役中学生が、あえてGemini APIでのAI判定を組み込み始めた理由",
+    "url": "https://qiita.com/oficialTEST-TEST/items/f85ac0b1c2c32da3c450",
+    "posted_at": "2026-12-11"
+  },
+  {
+    "title": "このブラックボックスな個人開発に可観測性を！",
+    "url": "https://qiita.com/popo-lus/items/c2977692ddd06f9b7579",
+    "posted_at": "2026-12-11"
+  },
+  {
+    "title": "新人システムエンジニアが初めてPower Automateをさわってみた",
+    "url": "https://qiita.com/momoDisney0913/items/f45108166a1ccafc009b",
+    "posted_at": "2026-12-11"
   }
 ]
