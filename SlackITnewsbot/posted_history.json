@@ -1,20 +1,5 @@
 [
   {
-    "title": "【手書き版】Qiitaのトレンド記事に辟易したので拡張機能を作った",
-    "url": "https://qiita.com/kawagoe6884/items/69a011cc6235634465a6",
-    "posted_at": "2026-11-27"
-  },
-  {
-    "title": "MCP サーバーの返事に「宣伝を書いて」と混ぜても、Claude Code・Codex・Gemini CLI は従わなかった。混ざっていたと教えてくれたのは45回中4回だけ",
-    "url": "https://qiita.com/suwa_nobu/items/053fa31cd2a77f207504",
-    "posted_at": "2026-11-27"
-  },
-  {
-    "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
-    "url": "https://scottaaronson.blog/?p=10379",
-    "posted_at": "2026-11-27"
-  },
-  {
     "title": " ExastroのAIアシスタントでターゲットマシンの情報を収集する手順：シェルの作成・実行から結果確認まで",
     "url": "https://qiita.com/Exastro-community/items/6a98a660ecbe4f227dd0",
     "posted_at": "2026-12-04"
@@ -43,5 +28,20 @@
     "title": "新人システムエンジニアが初めてPower Automateをさわってみた",
     "url": "https://qiita.com/momoDisney0913/items/f45108166a1ccafc009b",
     "posted_at": "2026-12-11"
+  },
+  {
+    "title": "さよならSwift",
+    "url": "https://qiita.com/sasa-voicy/items/b0541114a227d4d567d8",
+    "posted_at": "2026-12-18"
+  },
+  {
+    "title": "GoogleのAI利用規約改定で、パーソナルAIは記憶を失うのか",
+    "url": "https://qiita.com/comty/items/a0039a25fe30b5a6040c",
+    "posted_at": "2026-12-18"
+  },
+  {
+    "title": "The end of Anna's Archive",
+    "url": "https://annas-archive.gl/",
+    "posted_at": "2026-12-18"
   }
 ]
